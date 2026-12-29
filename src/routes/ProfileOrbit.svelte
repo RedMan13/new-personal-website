@@ -32,6 +32,7 @@
     onMount(() => {
         let pos = 0;
         let velocity = 0;
+        let direction = 0;
         let lastTarget = 0;
         let mx = 0;
         let my = 0;
@@ -43,20 +44,21 @@
             const box = orbitDiv.getBoundingClientRect();
             mx = (e.clientX - box.left) - (box.width / 2);
             my = (e.clientY - box.top) - (box.height / 2);
+
+            velocity = (Math.sqrt(e.movementX * e.movementX + e.movementY * e.movementY) / 140) * direction;
         });
 
-        const targetVel = 0.006;
+        const targetVel = 0.003;
         const returnRate = 250;
         function draw() {
-                console.log(velocity);
-            velocity = ((velocity - targetVel) * .1) + targetVel;
+            velocity = ((velocity - targetVel) * 0.9) + targetVel;
             pos += velocity;
             pos = ((pos + Math.PI) % (Math.PI * 2)) - Math.PI;
             if (heldTile >= 0) {
                 const twrong = (Math.atan2(my, mx)
                     - (heldTile / tiles.length * Math.PI * 2));
                 const target = twrong - Math.PI * 2 * Math.floor((twrong + Math.PI) / (Math.PI * 2));
-                velocity = target - lastTarget;
+                direction = Math.sign(target - lastTarget);
                 lastTarget = target;
                 pos = ((target - pos) * 0.3) + pos;
             }
@@ -68,8 +70,8 @@
                 let y = Math.sin(deg) * 130;
 
                 if (i === heldTile) {
-                    x = ((mx - x) * 0.1) + x;
-                    y = ((my - y) * 0.1) + y;
+                    x = ((mx - x) * 0.3) + x;
+                    y = ((my - y) * 0.3) + y;
 
                     const dist = ((mx - x) * (mx - x)) + ((my - y) * (my - y));
                     if (dist > 2000) {
