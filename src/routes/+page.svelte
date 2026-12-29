@@ -1,5 +1,6 @@
 <script lang="ts">
     import ProfileOrbit from "./ProfileOrbit.svelte";
+    import ProjectCarrosel from "./ProjectCarrosel.svelte";
 	import type { PageProps } from './$types';
     import { textifyNumber, sufixNumber } from "#lib/literacy-helpers.ts";
 
@@ -24,7 +25,34 @@
     <p>I am {yearsOld} years old with {textifyNumber(yearsExperience)} years total experience in Computer Programming, most of wich i put into
     Website Development. The specific langauges i work with the best are, in order, TypeScript, Svelte, React, JavaScript, Raw HTML/CSS, C#, Lua,
     Vue. I am also good at interface design, even in highly restricted conditions, such as pure text input/output.</p>
-    <iframe
+    <p>You can see the projects i have worked on over the years bellow and up in the nav bar.</p>
+    <ProjectCarrosel
+        links={[
+            {
+                title: 'PenguinMod',
+                link: 'https://penguinmod.com',
+                source: 'https://github.com/PenguinMod'
+            },
+            {
+                title: 'Scratch For Discord',
+                link: 'https://scratch-for-discord.com',
+                icon: 'https://scratch-for-discord.com/scratch.png',
+                source: 'https://github.com/scratch-for-discord/Web-Application_Frontend'
+            },
+            {
+                title: 'CC:T Discord',
+                link: 'https://github.com/RedMan13/cc-discord',
+                icon: '/github.svg'
+            },
+            {
+                title: 'Clamp Coding',
+                // link: 'https://clamp-coding.vercel.app',
+                link: 'https://github.com/ClampProject/ClampCoding',
+                icon: 'https://github.com/ClampProject/ClampCoding/blob/main/static/favicon.png?raw=true'
+            }
+        ]}
+    />
+    <!-- <iframe
         src="https://discord.com/widget?id=1248818317364301967&theme=dark"
         title="Hello!! You should join this for updates."
         width="234"
@@ -32,7 +60,7 @@
         allowtransparency
         frameborder="0"
         sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
-    ></iframe>
+    ></iframe> -->
 </div>
 
 <style>
@@ -45,5 +73,4 @@
         padding: 1rem;
         font-size: medium;
     }
-
 </style>
