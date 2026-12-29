@@ -20,7 +20,12 @@
 </script>
 
 {#if typeof href === 'string'}
-    <a {...unknowns} {href} class={["nav-button-body", "link-button", noHover || 'button-hover']}>
+    <a
+        title={href}
+        {...unknowns}
+        {href}
+        class={["nav-button-body", "link-button", noHover || 'button-hover']}
+    >
         {@render children?.()}
         {label}
         {#if !noIcon}<img class="link-icon" src={followLink} alt="Follow link">{/if}
