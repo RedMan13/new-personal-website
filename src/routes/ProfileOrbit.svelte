@@ -14,14 +14,26 @@
         .map(([title, link]) => ({ title, link, ent: null })));
 
     tiles.splice(tiles.length / 2, 0, {
-        title: 'Previous Page',
+        title: 'Previous (Steveo) Page',
         link: 'https://steve0greatness.github.io/webring/sites/godslayerakp/prev.xhtml',
         icon: '/webring-prev.png',
         ent: null
     });
+    tiles.splice(tiles.length / 2, 0, {
+        title: 'Previous (Moss) Page',
+        link: 'https://mossring.dotun.cc/godslayerakp/prev',
+        icon: '/webring-prev.png',
+        ent: null
+    });
     tiles.unshift({
-        title: 'Next Page',
+        title: 'Next (Steveo) Page',
         link: 'https://steve0greatness.github.io/webring/sites/godslayerakp/next.xhtml',
+        icon: '/webring-next.png',
+        ent: null
+    });
+    tiles.unshift({
+        title: 'Next (Moss) Page',
+        link: 'https://mossring.dotun.cc/godslayerakp/next',
         icon: '/webring-next.png',
         ent: null
     });

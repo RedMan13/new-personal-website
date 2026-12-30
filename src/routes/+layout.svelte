@@ -12,8 +12,7 @@
 
 <div class="wrapper">
 	<div class="nav-bar">
-		<NavButton href="/" noIcon noHover><MyLogo /></NavButton>
-		<NavButton label="Im killing you live" />
+		<MyLogo />
 		<NavButton label="Link!" href="/else" />
 	</div>
 	<div class="primary-body">
@@ -32,9 +31,8 @@
 		flex-direction: row;
 		align-items: center;
 		box-sizing: border-box;
-		padding: 0 .3rem;
 		box-shadow: 0 2rem 1rem var(--secondary-color);
-		background-color: var(--secondary-color);
+		background: var(--secondary-color);
 		color: var(--secondary-text);
 	}
 	.primary-body {
