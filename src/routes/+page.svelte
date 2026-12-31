@@ -22,7 +22,8 @@
 <div class="blurbious-the-third">
     <p>Hello!!!! Welcome to my crack in the wall!! I hope your visit here is fun. <em>You are the {sufixNumber(data.visitors)} visitor!</em></p>
     <p>This website is a participant of the <a href="https://steve0greatness.github.io/webring">0greatness webring</a> and the
-    <a href="https://mossring.dotun.cc/">MossRing</a>, go check them out!</p>
+    <a href="https://mossring.dotun.cc/">MossRing</a>, go check them out! Mossing also provides a <a href="https://mossring.dotun.cc/random">
+    random page</a> option.</p>
     <p>I am {yearsOld} years old with {textifyNumber(yearsExperience)} years total experience in Computer Programming, most of wich i put into
     Website Development. The specific langauges i work with the best are, in order, TypeScript, Svelte, React, JavaScript, Raw HTML/CSS, C#, Lua,
     Vue. I am also good at interface design, even in highly restricted conditions, such as pure text input/output.</p>
@@ -52,8 +53,8 @@
                 icon: 'https://github.com/ClampProject/ClampCoding/blob/main/static/favicon.png?raw=true'
             }
         ]}
-    />
-    <!-- <iframe
+    /><br>
+    <iframe
         src="https://discord.com/widget?id=1248818317364301967&theme=dark"
         title="Hello!! You should join this for updates."
         width="234"
@@ -61,7 +62,7 @@
         allowtransparency
         frameborder="0"
         sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
-    ></iframe> -->
+    ></iframe>
 </div>
 
 <style>
